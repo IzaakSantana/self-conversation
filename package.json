@@ -1,0 +1,30 @@
+{
+  "name": "self-conversation",
+  "version": "1.0.0",
+  "description": "Electron simple app for practice purposes (or offline chat if you find an use for it)",
+  "keywords": [
+    "chat",
+    "offline",
+    "practice",
+    "conversation"
+  ],
+  "homepage": "https://github.com/IzaakSantana/self-conversation#readme",
+  "bugs": {
+    "url": "https://github.com/IzaakSantana/self-conversation/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/IzaakSantana/self-conversation.git"
+  },
+  "license": "MIT",
+  "author": "IzaakSantana",
+  "type": "commonjs",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "electron": "^41.1.1"
+  }
+}
